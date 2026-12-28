@@ -8,7 +8,7 @@ The website is plain HTML, CSS and JavaScript. No installation, build, PHP, data
 
 1. Extract `ijblux-github-pages.zip` from the `output` folder.
 2. Create a new GitHub repository, or use the repository in which you want to publish this association website. A public repository works with GitHub Free.
-3. Upload the **contents** of the extracted folder. `index.html` must be directly at the repository root, alongside `styles.css`, `script.js`, `README.md`, `.nojekyll` and the `assets` folder. Do not upload the ZIP itself or nest everything inside another folder.
+3. Upload the **contents** of the extracted folder. `index.html` must be directly at the repository root, alongside `robots.txt`, `sitemap.xml`, the IndexNow verification file, `styles.css`, `script.js`, `README.md`, `.nojekyll` and the `assets` folder. Do not upload the ZIP itself or nest everything inside another folder.
 4. Open **Settings → Pages**. Under **Build and deployment**, select **Deploy from a branch**.
 5. Choose your publishing branch (usually `main`) and **/(root)**, then click **Save**.
 6. GitHub will show your website address in the Pages settings after deployment finishes.
@@ -49,3 +49,7 @@ The website does not invent participant numbers, awards, funding, testimonials o
 The previous German association pages, project archive, blog, reimbursement tools, admin panels, document-signing tools, Google Drive integrations, Secret Friend game, WhatsApp widget, server code and framework dependencies have been removed. An archive of the original application was saved locally before the replacement. Existing private local state is excluded from the upload ZIP and ignored by Git.
 
 Only the files listed above, this README and `.nojekyll` belong in the publishing folder. The ZIP contains exactly those files. There is no existing-domain `CNAME`, analytics, cookie storage, web form or external font/image request. Registration information appears in Contact. The footer includes a Privacy button.
+
+## Search discovery
+
+The canonical site is https://ijblasbl.github.io/. Update the absolute URLs in index.html, robots.txt and sitemap.xml if the domain changes. The single-page site has one sitemap entry. Keep the public IndexNow verification file `c3850ea1a3f4eb6b23c832a840b402b4.txt` at the site root. Search engines decide whether and when to index the site.

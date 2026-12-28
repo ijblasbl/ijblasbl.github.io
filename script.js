@@ -11,7 +11,7 @@
       heroAction: 'Découvrir l’association', heroContact: 'Échangeons', heroCaption: 'Un moment de notre café linguistique.',
       location: 'Basée à Oberkorn, au Luxembourg', nonprofit: 'Association sans but lucratif · a.s.b.l.', established: 'Fondée en 2026',
       aboutLabel: 'L’association', aboutTitle: 'Les possibilités naissent de la rencontre.',
-      aboutLead: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. est une association sans but lucratif qui soutient la jeunesse, l’apprentissage et la coopération au Luxembourg et à l’international.',
+      aboutLead: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. (IJBL ASBL) est une association sans but lucratif qui soutient la jeunesse, l’apprentissage et la coopération au Luxembourg et à l’international.',
       aboutBody: 'Notre objectif est de favoriser le développement personnel, social et professionnel, la compréhension interculturelle et la participation active à la société. Nous accordons une attention particulière aux jeunes et aux personnes ayant moins de possibilités de participer.',
       aboutPrinciple: 'Plus de possibilités d’apprendre. Plus de façons de participer. Plus de liens entre les cultures.',
       aboutDetails: 'Informations sur l’association', aboutRegistered: 'Immatriculée', registrationDate: '3 septembre 2026',
@@ -44,9 +44,8 @@
       privacyBody: 'Ce site n’utilise ni outils d’analyse, ni cookies publicitaires, ni services tiers intégrés, ni formulaires de contact. Le choix de langue s’applique uniquement à la page actuelle et n’est pas enregistré.',
       privacyHost: 'Lorsqu’il est hébergé sur GitHub Pages, l’hébergeur traite les données techniques des requêtes conformément à sa propre déclaration de confidentialité. Pour toute question concernant des informations partagées par e-mail, contactez ijblasbl@gmail.com.',
       privacyLink: 'Déclaration de confidentialité de GitHub ↗', announcement: 'La langue du site est maintenant le français.',
-      pageTitle: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. | Jeunesse, éducation et rencontres au Luxembourg',
-      pageDescription: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. Une association luxembourgeoise pour la jeunesse, l’éducation, l’inclusion et la coopération internationale. RCS F15901.',
-      socialDescription: 'Une nouvelle association luxembourgeoise qui rapproche les personnes grâce à l’éducation, la compréhension interculturelle et la participation.'
+      pageTitle: 'IJBL ASBL | Jeunesse et éducation au Luxembourg',
+      pageDescription: 'IJBL ASBL est une association luxembourgeoise qui réunit les jeunes autour d’ateliers, d’échanges culturels et de projets locaux.',
     },
     de: {
       skip: 'Zum Inhalt springen', navigation: 'Hauptnavigation', chooseLanguage: 'Sprache wählen', homeLink: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. Startseite',
@@ -57,7 +56,7 @@
       heroAction: 'Den Verein kennenlernen', heroContact: 'Ins Gespräch kommen', heroCaption: 'Ein Moment aus unserem Sprachcafé.',
       location: 'Mit Sitz in Oberkorn, Luxemburg', nonprofit: 'Vereinigung ohne Gewinnzweck · a.s.b.l.', established: 'Gegründet 2026',
       aboutLabel: 'Der Verein', aboutTitle: 'Chancen entstehen durch Begegnung.',
-      aboutLead: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. ist eine Vereinigung ohne Gewinnzweck. Der Verein fördert junge Menschen, Bildung und Zusammenarbeit in Luxemburg und auf internationaler Ebene.',
+      aboutLead: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. (IJBL ASBL) ist eine Vereinigung ohne Gewinnzweck. Der Verein fördert junge Menschen, Bildung und Zusammenarbeit in Luxemburg und auf internationaler Ebene.',
       aboutBody: 'Unser Ziel ist es, die persönliche, soziale und berufliche Entwicklung, interkulturelles Verständnis und aktive gesellschaftliche Teilhabe zu fördern. Ein besonderer Schwerpunkt liegt auf jungen Menschen und Personen mit geringeren Teilhabechancen.',
       aboutPrinciple: 'Mehr Möglichkeiten zum Lernen. Mehr Wege zur Teilhabe. Mehr Verbindungen zwischen Kulturen.',
       aboutDetails: 'Vereinsangaben', aboutRegistered: 'Eingetragen', registrationDate: '3. September 2026',
@@ -90,9 +89,8 @@
       privacyBody: 'Diese Website verwendet keine Analysewerkzeuge, Werbe-Cookies, eingebetteten Drittanbieterdienste oder Kontaktformulare. Die Sprachwahl gilt nur für die aktuelle Seite und wird nicht gespeichert.',
       privacyHost: 'Bei einer Veröffentlichung über GitHub Pages verarbeitet der Hostinganbieter technische Anfragedaten nach seiner eigenen Datenschutzerklärung. Bei Fragen zu per E-Mail übermittelten Informationen wenden Sie sich an ijblasbl@gmail.com.',
       privacyLink: 'Datenschutzerklärung von GitHub ↗', announcement: 'Die Sprache der Website ist jetzt Deutsch.',
-      pageTitle: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. | Jugend, Bildung und Begegnung in Luxemburg',
-      pageDescription: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. Ein luxemburgischer Verein für Jugendentwicklung, Bildung, Inklusion und internationale Zusammenarbeit. RCS F15901.',
-      socialDescription: 'Ein neuer luxemburgischer Verein, der Menschen durch Bildung, interkulturelles Verständnis und Teilhabe verbindet.'
+      pageTitle: 'IJBL ASBL | Jugend und Bildung in Luxemburg',
+      pageDescription: 'IJBL ASBL ist ein Luxemburger Jugendverein, der junge Menschen durch Workshops, Kulturaustausch und lokale Projekte zusammenbringt.',
     }
   };
   Object.assign(translations.fr, {
@@ -199,7 +197,6 @@
     ['closeMenu', 'Close navigation'], ['announcement', 'The website language is now English.'],
     ['pageTitle', document.title],
     ['pageDescription', document.querySelector('meta[name="description"]').content],
-    ['socialDescription', document.querySelector('meta[property="og:description"]').content]
   ]);
   let language = 'en';
   const navigation = document.getElementById('main-nav');
@@ -222,7 +219,7 @@
     document.title = copy.pageTitle;
     document.querySelector('meta[name="description"]').content = copy.pageDescription;
     document.querySelector('meta[property="og:title"]').content = copy.pageTitle;
-    document.querySelector('meta[property="og:description"]').content = copy.socialDescription;
+    document.querySelector('meta[property="og:description"]').content = copy.pageDescription;
     setMenu(menuToggle.getAttribute('aria-expanded') === 'true');
     document.getElementById('language-announcement').textContent = copy.announcement;
   }
