@@ -97,6 +97,10 @@
     }
   };
   Object.assign(translations.fr, {
+    "moreBio0": "En savoir plus sur Daria",
+    "moreBio1": "En savoir plus sur Katharina",
+    "moreBio2": "En savoir plus sur Rania",
+    "moreBio3": "En savoir plus sur Youssef",
     "start": "Accueil",
     "activities": "Activités",
     "board": "Conseil",
@@ -137,6 +141,10 @@
     "contactTitle": "Rejoignez-nous ou devenez partenaire"
 });
   Object.assign(translations.de, {
+    "moreBio0": "Mehr über Daria",
+    "moreBio1": "Mehr über Katharina",
+    "moreBio2": "Mehr über Rania",
+    "moreBio3": "Mehr über Youssef",
     "start": "Start",
     "activities": "Aktivitäten",
     "board": "Vorstand",
@@ -250,3 +258,19 @@
   menuToggle.hidden = false;
   document.documentElement.classList.add('js');
 })();
+
+// Match the collapsed profile heights across both sections, even after translation.
+const profiles = [...document.querySelectorAll('.board-grid article')];
+function sizeProfiles() {
+  const root = document.documentElement;
+  root.style.removeProperty('--profile-height');
+  const heights = profiles.map(card => {
+    const details = card.querySelector('details[open]');
+    const extra = details ? details.offsetHeight - details.querySelector('summary').offsetHeight : 0;
+    return card.getBoundingClientRect().height - extra;
+  });
+  root.style.setProperty('--profile-height', Math.ceil(Math.max(...heights)) + 'px');
+}
+document.fonts.ready.then(sizeProfiles);
+window.addEventListener('resize', sizeProfiles);
+new MutationObserver(sizeProfiles).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });

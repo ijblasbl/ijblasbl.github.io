@@ -32,17 +32,18 @@ img{display:block;object-fit:cover}
 .eyebrow,.work-category,.detail-label{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--blue)}
 .eyebrow:before{content:"";width:34px;height:3px;background:var(--gold)}
 .hero .eyebrow,.contact-section .eyebrow{color:white}
+.hero .eyebrow{letter-spacing:.065em;font-size:12px}
 .hero .eyebrow:before{display:none}
 .hero .eyebrow span:first-child{color:var(--gold);font-size:18px}
 h1,h2,h3{line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
-h1{font-size:clamp(44px,5.25vw,74px);margin:24px 0;font-weight:750;line-height:1.03}
-h1 em{display:block;font:italic 1.13em/1.04 Georgia,serif;color:var(--gold);letter-spacing:-.055em}
-html:not(:lang(en)) h1{font-size:clamp(40px,4.35vw,62px)}
-.intro{font-size:clamp(17px,1.4vw,20px);max-width:510px;color:#eff4ff;line-height:1.55}
+h1{font-size:clamp(36px,4.35vw,62px);margin:20px 0;font-weight:700;line-height:1.12;letter-spacing:-.025em}
+h1 em{display:block;font:inherit;color:var(--gold)}
+html:not(:lang(en)) h1{font-size:clamp(29px,3.55vw,50px)}
+.intro{font-size:clamp(16px,1.3vw,18px);max-width:465px;color:#eff4ff;line-height:1.55}
 .actions{gap:14px;margin-top:34px;flex-wrap:wrap}
-.button{background:var(--gold);color:var(--ink);font-size:16px;padding:15px 25px;line-height:1.4}
+.button{background:var(--gold);color:var(--ink);font-size:15px;padding:13px 22px;line-height:1.4}
 .button span[aria-hidden]{font-size:22px;line-height:1}
-.outline{color:white;background:none;border:1px solid #ffffff99;padding-block:14px}
+.outline{color:white;background:none;border:1px solid #ffffff99;padding-block:12px}
 .button:hover,.nav-contact:hover{transform:translateY(-3px)}
 .gallery{position:relative;width:97%}
 .print{background:white;padding:13px 13px 0;border-radius:16px;box-shadow:0 20px 36px #001c623d;transform:rotate(3deg);color:var(--ink)}
@@ -73,7 +74,7 @@ svg:not(.flight){fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:
 .work-item-copy{flex:1}
 .work-category{font-size:12px;margin:22px 0 10px;letter-spacing:.08em}
 .work-item-copy .text-link,.board-grid a{margin-top:auto}
-.work-description,.board-grid p,.focus-item p,#members p{color:#465873;font-size:16px;margin:14px 0 22px}
+.work-description,.board-grid p,.focus-item p{color:#465873;font-size:16px;margin:14px 0 22px}
 #about{background:var(--light)}
 .about-copy{grid-template-columns:1fr 1fr;gap:6%}
 .lead{font-size:21px;font-weight:600;line-height:1.45}
@@ -97,7 +98,13 @@ summary:after{content:"+";margin-left:auto;font-size:24px;color:var(--blue)}
 details[open] summary:after{content:"−"}
 summary:hover{color:var(--blue)}
 summary strong{font-size:23px;width:34%}
-#members p{max-width:780px;margin-top:0}
+.board-grid details{border:0;width:100%;margin-top:auto}
+.board-grid summary{display:flex;padding:0;color:var(--blue);font-size:15px;font-weight:700}
+.board-grid summary:after{font-size:20px;line-height:1}
+.board-grid summary:hover span{text-decoration:underline}
+.board-grid details p{margin-bottom:0}
+.board-grid article{min-height:var(--profile-height,auto)}
+.portrait img[src$="daria.webp"]{object-position:center 25%}
 .contact-inner{grid-template-columns:2fr 1fr;gap:10%}
 .contact-email{display:inline-block;font-size:clamp(21px,3vw,36px);color:var(--gold);font-weight:700;margin:26px 0}
 .contact-email span{margin-left:10px}
@@ -144,8 +151,8 @@ h3{font-size:22px}
 .nav-contact{padding:9px 12px;font-size:12px;gap:4px}
 .hero-inner,.work-grid,.about-copy,.board-grid,.contact-inner{grid-template-columns:1fr;gap:34px}
 .hero-inner{padding:48px 0 60px;gap:65px}
-h1{font-size:clamp(36px,10.6vw,62px);margin:18px 0}
-html:not(:lang(en)) h1{font-size:9vw}
+h1{font-size:clamp(30px,9.3vw,52px);margin:18px 0}
+html:not(:lang(en)) h1{font-size:7.6vw}
 .actions{margin-top:24px}
 .gallery{width:92%;max-width:460px;margin:auto}
 .flight{display:block;top:-54px;left:54%;width:31%;transform:rotate(-9deg)}
@@ -178,6 +185,8 @@ html:not(.js) .site-header{position:static}
 .brand{width:58px}
 .brand-mark{width:69px;left:-6px;top:-8px}
 .nav-contact{padding:9px 7px}
-h1{font-size:10.45vw}
+h1{font-size:9.3vw}
 .actions .button{font-size:13px;padding:12px 10px}
 }
+.board-grid{align-items:start}
+@media(min-width:761px){#members article:last-child:nth-child(3n+1){grid-column:2}}
