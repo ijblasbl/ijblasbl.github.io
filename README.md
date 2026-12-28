@@ -36,7 +36,7 @@ Then open `http://127.0.0.1:8080`.
 - `assets/SOURCES.md`: source links for activity images, board profiles and portraits.
 - `assets/dm-sans.woff2` and `assets/OFL.txt`: local font and license.
 
-Our Team groups the Board of Directors and Members into separate rows with short biographies. Confirm permission for board portrait reuse before publishing.
+Our Team groups the Board and Members into separate rows with short biographies. Confirm permission for board portrait reuse before publishing.
 
 When changing English text or adding sections, update both translation dictionaries in `script.js`. Keep all local asset links relative (`./assets/...`) so repository-based Pages URLs continue to work. The contact email is **ijblasbl@gmail.com**, as specified by the association owner. The official Instagram account is [@ijblux.asbl](https://www.instagram.com/ijblux.asbl/), explicitly shown in the contact section. The official logo from this account appears in the header, footer and browser icon.
 
@@ -48,4 +48,4 @@ The website does not invent participant numbers, awards, funding, testimonials o
 
 The previous German association pages, project archive, blog, reimbursement tools, admin panels, document-signing tools, Google Drive integrations, Secret Friend game, WhatsApp widget, server code and framework dependencies have been removed. An archive of the original application was saved locally before the replacement. Existing private local state is excluded from the upload ZIP and ignored by Git.
 
-Only the files listed above, this README and `.nojekyll` belong in the publishing folder. The ZIP contains exactly those files. There is no existing-domain `CNAME`, analytics, cookie storage, web form or external font/image request. The footer includes the association's registration information and a brief description of site privacy.
+Only the files listed above, this README and `.nojekyll` belong in the publishing folder. The ZIP contains exactly those files. There is no existing-domain `CNAME`, analytics, cookie storage, web form or external font/image request. Registration information appears in Contact. The footer includes a Privacy button.

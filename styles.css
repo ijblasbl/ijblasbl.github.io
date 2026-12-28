@@ -4,15 +4,15 @@
 body,h1,h2,h3,p,figure{margin:0}
 body{font:400 17px/1.6 DM,Arial,sans-serif;color:var(--ink)}
 a{color:inherit;text-decoration:none}
-button,summary{cursor:pointer}
+button{cursor:pointer}
 button{color:inherit;border:none;background:none;font:inherit}
 img{display:block;object-fit:cover}
 [hidden]{display:none!important}
 .container{width:min(86%,1200px);margin:auto}
 .sr-only,.skip-link:not(:focus){position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .site-header{position:sticky;top:0;background:white;z-index:5;box-shadow:0 1px 0 #09245812}
-.header-inner,.header-controls,.main-nav,.language-switch,.actions,.arrows,.work-intro,.footer-top,.footer-brand,.footer-bottom{display:flex;align-items:center}
-.header-inner,.footer-top,.work-intro,.footer-bottom{justify-content:space-between}
+.header-inner,.header-controls,.main-nav,.language-switch,.actions,.arrows,.work-intro,.footer-top,.footer-brand{display:flex;align-items:center}
+.header-inner,.footer-top,.work-intro{justify-content:space-between}
 .header-inner{min-height:82px;font-size:15px;font-weight:650;gap:18px}
 .brand{width:98px;height:70px;overflow:hidden;position:relative}
 .brand-mark{position:absolute;width:116px;height:auto;left:-10px;top:-23px}
@@ -85,13 +85,6 @@ svg:not(.flight){fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:
 .focus-item h3{font-size:21px}
 .focus-item p{margin-bottom:0}
 .portrait img[src$="meric.jpg"]{transform:scale(1.65);object-position:50% 68%}
-details{border-bottom:1px solid var(--line)}
-summary{display:flex;align-items:center;gap:16px;list-style:none;padding-block:24px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:"+";margin-left:auto;font-size:24px;color:var(--blue)}
-details[open] summary:after{content:"−"}
-summary:hover{color:var(--blue)}
-summary strong{font-size:23px;width:34%}
 .portrait img[src$="daria.webp"]{object-position:center 25%}
 .contact-inner{grid-template-columns:2fr 1fr;gap:10%}
 .contact-email{display:inline-block;font-size:clamp(21px,3vw,36px);color:var(--gold);font-weight:700;margin:26px 0}
@@ -101,12 +94,22 @@ summary strong{font-size:23px;width:34%}
 .contact-details{align-self:center;display:grid;gap:24px}
 address{font-style:normal}
 .email-hint{display:none}
-footer{padding:32px 0;font-size:14px}
+footer{padding:22px 0;font-size:14px}
 .footer-brand{gap:12px;font-weight:700;max-width:420px}
-.footer-top,.footer-bottom{gap:22px;flex-wrap:wrap}
-.footer-bottom{padding-top:26px}
-.disclosure-content{padding-bottom:22px;max-width:760px}
-.disclosure-content a{text-decoration:underline}
+.footer-top{gap:32px}
+.footer-brand{margin-right:auto;line-height:1.4}
+.footer-brand img{flex:none}
+.footer-top .text-link{white-space:nowrap;padding:10px 0}
+#privacy{width:min(90%,560px);padding:28px;border:none;border-radius:16px;color:var(--ink);font-size:16px}
+#privacy::backdrop{background:#071d48a6}
+#privacy button{float:right;font-size:28px;line-height:1}
+#privacy p{margin:16px 0}
+#privacy a{color:var(--blue);text-decoration:underline}
+@media(max-width:760px){
+  .footer-top{flex-wrap:wrap;gap:8px 20px}
+  .footer-brand{flex-basis:100%;max-width:none}
+  .footer-brand img{width:54px;height:54px}
+}
 @media(max-width:1100px){
 .container{width:90%}
 .header-controls{gap:10px}
@@ -150,10 +153,6 @@ figcaption{min-height:56px;font-size:14px}
 .work-intro{align-items:start;gap:14px;flex-direction:column}
 .work-intro h2{margin-top:8px}
 .focus-grid{grid-template-columns:1fr}
-summary{display:grid;grid-template-columns:1fr auto;gap:4px}
-summary strong{width:auto;font-size:20px}
-summary span{font-size:14px}
-summary:after{grid-column:2;grid-row:1/3}
 .main-nav{flex-wrap:wrap;padding-bottom:12px}
 html:not(.js) .site-header{position:static}
 }

@@ -39,12 +39,11 @@
       contactLabel: 'Nous contacter', contactTitle: 'Tout commence par une conversation.',
       contactIntro: 'Vous souhaitez en savoir plus sur notre mission, devenir membre ou envisager une collaboration ? Nous serions heureux d’échanger avec vous.',
       emailHint: 'Écrire à l’association', registeredOffice: 'Siège social', registration: 'Immatriculation', founded: 'Fondation', foundationDate: '15 août 2026',
-      backTop: 'Haut de page', legalTitle: 'Informations sur l’association',
-      legalDates: 'Fondée le 15 août 2026. Immatriculée le 3 septembre 2026.', legalRepresentative: 'Représentée par son président, Vidit Goyal.',
+      backTop: 'Haut de page', closePrivacy: 'Fermer',
       privacyTitle: 'Confidentialité',
       privacyBody: 'Ce site n’utilise ni outils d’analyse, ni cookies publicitaires, ni services tiers intégrés, ni formulaires de contact. Le choix de langue s’applique uniquement à la page actuelle et n’est pas enregistré.',
       privacyHost: 'Lorsqu’il est hébergé sur GitHub Pages, l’hébergeur traite les données techniques des requêtes conformément à sa propre déclaration de confidentialité. Pour toute question concernant des informations partagées par e-mail, contactez ijblasbl@gmail.com.',
-      privacyLink: 'Déclaration de confidentialité de GitHub ↗', footerNote: 'Jeunesse. Éducation. Rencontres.', announcement: 'La langue du site est maintenant le français.',
+      privacyLink: 'Déclaration de confidentialité de GitHub ↗', announcement: 'La langue du site est maintenant le français.',
       pageTitle: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. | Jeunesse, éducation et rencontres au Luxembourg',
       pageDescription: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. Une association luxembourgeoise pour la jeunesse, l’éducation, l’inclusion et la coopération internationale. RCS F15901.',
       socialDescription: 'Une nouvelle association luxembourgeoise qui rapproche les personnes grâce à l’éducation, la compréhension interculturelle et la participation.'
@@ -86,11 +85,11 @@
       contactLabel: 'Kontakt', contactTitle: 'Gute Dinge beginnen mit einem Gespräch.',
       contactIntro: 'Sie interessieren sich für unsere Ziele, eine Mitgliedschaft oder eine mögliche Zusammenarbeit? Wir freuen uns, von Ihnen zu hören.',
       emailHint: 'Dem Verein schreiben', registeredOffice: 'Vereinssitz', registration: 'Eintragung', founded: 'Gründung', foundationDate: '15. August 2026',
-      backTop: 'Nach oben', legalTitle: 'Vereinsangaben', legalDates: 'Gegründet am 15. August 2026. Eingetragen am 3. September 2026.', legalRepresentative: 'Vertreten durch den Präsidenten Vidit Goyal.',
+      backTop: 'Nach oben', closePrivacy: 'Schließen',
       privacyTitle: 'Datenschutz',
       privacyBody: 'Diese Website verwendet keine Analysewerkzeuge, Werbe-Cookies, eingebetteten Drittanbieterdienste oder Kontaktformulare. Die Sprachwahl gilt nur für die aktuelle Seite und wird nicht gespeichert.',
       privacyHost: 'Bei einer Veröffentlichung über GitHub Pages verarbeitet der Hostinganbieter technische Anfragedaten nach seiner eigenen Datenschutzerklärung. Bei Fragen zu per E-Mail übermittelten Informationen wenden Sie sich an ijblasbl@gmail.com.',
-      privacyLink: 'Datenschutzerklärung von GitHub ↗', footerNote: 'Jugend. Bildung. Begegnung.', announcement: 'Die Sprache der Website ist jetzt Deutsch.',
+      privacyLink: 'Datenschutzerklärung von GitHub ↗', announcement: 'Die Sprache der Website ist jetzt Deutsch.',
       pageTitle: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. | Jugend, Bildung und Begegnung in Luxemburg',
       pageDescription: 'Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. Ein luxemburgischer Verein für Jugendentwicklung, Bildung, Inklusion und internationale Zusammenarbeit. RCS F15901.',
       socialDescription: 'Ein neuer luxemburgischer Verein, der Menschen durch Bildung, interkulturelles Verständnis und Teilhabe verbindet.'
@@ -237,7 +236,6 @@
     }
   });
   window.matchMedia('(max-width: 960px)').addEventListener('change', () => setMenu(false));
-  document.getElementById('year').textContent = String(new Date().getFullYear());
   document.querySelector('.language-switch').hidden = false;
   menuToggle.hidden = false;
   document.documentElement.classList.add('js');
