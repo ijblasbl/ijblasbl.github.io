@@ -29,11 +29,14 @@ Then open `http://127.0.0.1:8080`.
 
 - `index.html`: association information and English text.
 - `styles.css`: colours, spacing, typography and responsive layout.
-- `script.js`: French/German translations and the mobile menu.
-- `assets/language-cafe.jpg`: the banner photo and language café activity photo.
+- `script.js`: French/German translations and the mobile menu, navigation highlighting and activity gallery.
+- `assets/language-cafe.jpg`: language café activity photo.
 - `assets/favicon.png`: browser icon derived from the official association logo.
 - `assets/*.jpg`: the association’s logo and three activity photos from its Instagram page.
-- `assets/SOURCES.md`: the original source links for those images.
+- `assets/SOURCES.md`: source links for activity images, board profiles and portraits.
+- `assets/dm-sans.woff2` and `assets/OFL.txt`: local font and license.
+
+The board and members are separate sections. Each member profile uses a native expandable disclosure. Confirm permission for board portrait reuse before publishing.
 
 When changing English text or adding sections, update both translation dictionaries in `script.js`. Keep all local asset links relative (`./assets/...`) so repository-based Pages URLs continue to work. The contact email is **ijblasbl@gmail.com**, as specified by the association owner. The official Instagram account is [@ijblux.asbl](https://www.instagram.com/ijblux.asbl/), explicitly shown in the contact section. The official logo from this account appears in the header, footer and browser icon.
 
