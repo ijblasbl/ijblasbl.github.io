@@ -36,7 +36,7 @@ Then open `http://127.0.0.1:8080`.
 - `assets/SOURCES.md`: source links for activity images, board profiles and portraits.
 - `assets/dm-sans.woff2` and `assets/OFL.txt`: local font and license.
 
-The board and members are separate sections. Each member profile uses a native expandable disclosure. Confirm permission for board portrait reuse before publishing.
+Our Team groups the Board of Directors and Members into separate rows with short biographies. Confirm permission for board portrait reuse before publishing.
 
 When changing English text or adding sections, update both translation dictionaries in `script.js`. Keep all local asset links relative (`./assets/...`) so repository-based Pages URLs continue to work. The contact email is **ijblasbl@gmail.com**, as specified by the association owner. The official Instagram account is [@ijblux.asbl](https://www.instagram.com/ijblux.asbl/), explicitly shown in the contact section. The official logo from this account appears in the header, footer and browser icon.
 

@@ -97,10 +97,6 @@
     }
   };
   Object.assign(translations.fr, {
-    "moreBio0": "En savoir plus sur Daria",
-    "moreBio1": "En savoir plus sur Katharina",
-    "moreBio2": "En savoir plus sur Rania",
-    "moreBio3": "En savoir plus sur Youssef",
     "start": "Accueil",
     "activities": "Activités",
     "board": "Conseil",
@@ -120,31 +116,23 @@
     "latest": "Nos activités",
     "who": "À propos d’IJBL",
     "people": "Notre équipe",
-    "leaders": "Notre conseil d’administration",
-    "director0": "Vidit coordonne des projets internationaux de jeunesse et d’éducation sur le développement durable, le numérique et le dialogue interculturel. Il préside aussi une association de jeunesse et d’éducation à Kaiserslautern, en Allemagne.",
+    "leaders": "Conseil d’administration",
+    "director0": "Vidit coordonne des projets de jeunesse sur la durabilité, le numérique et le dialogue interculturel. Il préside aussi une association de jeunesse à Kaiserslautern, en Allemagne.",
     "coe": "Conseil de l’Europe (PDF)",
-    "director1": "Formateur et chef de projet, Meriç utilise l’art, la musique et le folklore dans son travail avec les jeunes. Il organise des échanges, des formations et des projets de coopération Erasmus+.",
-    "director2": "Orkhan associe dialogue interculturel et participation citoyenne au Luxembourg. Le Conseil de l’Europe le cite parmi les participants à sa formation Young Activists for Democracy au titre de l’Association Luxembourgeoise pour le Dialogue Interculturel.",
-    "ourMembers": "Nos membres",
+    "director1": "Meriç utilise les arts, la musique et le folklore dans son travail avec les jeunes. Il organise des échanges Erasmus+ et des formations pour les animateurs.",
+    "director2": "Orkhan contribue au dialogue interculturel au Luxembourg. Il a participé à la formation Young Activists for Democracy du Conseil de l’Europe.",
+    "ourMembers": "Membres",
     "topic0": "Design, illustration et jeunesse",
     "bioA0": "Graphiste et illustratrice en Estonie, Daria termine une licence en design des médias et publicité à l’école supérieure Pallas. Elle travaille dans la narration visuelle, le marketing et les réseaux sociaux. Elle parle russe, anglais et estonien.",
-    "bioB0": "Participante et cheffe d’équipe dans des échanges, formations et projets de renforcement des capacités Erasmus+, elle a animé des activités pour des groupes internationaux. Elle a été volontaire du Corps européen de solidarité en Pologne et en Bulgarie et a contribué à VitaTiim en Estonie. Elle a fait des stages chez Pangaea Youth Network au Danemark et en marketing et design à Chypre et en Slovaquie. Elle explore comment l’art aide les jeunes à s’exprimer et à s’engager localement.",
     "topic1": "Droit européen et inclusion",
     "bioA1": "Katharina étudie le droit à l’université de Leipzig en Allemagne, avec une spécialisation en droit pénal et européen. Après avoir réussi le premier examen d’État, elle prépare le second.",
-    "bioB1": "Elle a dirigé des équipes dans des projets européens et accompagne bénévolement des personnes handicapées, surtout des jeunes. Ses expériences avec Erasmus+ et d’autres initiatives européennes ont nourri son intérêt pour les échanges culturels et les activités collectives informelles qui créent des liens durables entre des personnes de différents horizons.",
     "topic2": "Coopération internationale et durabilité",
     "bioA2": "Rania travaille dans la jeunesse et la coopération internationale. Titulaire d’une licence en sciences de la vie et de l’environnement et d’un master professionnel en gestion des changements environnementaux en Méditerranée, elle prépare un second master en gestion durable de l’eau et de l’agriculture.",
-    "bioB2": "Au sein de WeYouth Tunisia et d’AIESEC Tunisia, Rania a développé des partenariats, rédigé des demandes de subvention et des rapports, coordonné des groupes et animé des ateliers. Elle connaît les échanges Erasmus+ (KA152), les formations (KA153), la coopération et le renforcement des capacités. Ses expériences en Espagne et en Turquie nourrissent son engagement pour l’inclusion, l’égalité des genres, la paix, la protection de l’environnement et la participation citoyenne.",
     "topic3": "Génie logiciel et éducation numérique",
     "bioA3": "Youssef est ingénieur logiciel dans une start-up tunisienne qui développe des applications de gestion de la relation client. Il est aussi bénévole dans le travail de jeunesse et l’éducation non formelle.",
-    "bioB3": "Chef d’équipe lors d’échanges Erasmus+ KA1, il a accompagné des groupes interculturels. Il souhaite concevoir des activités interactives qui aident les jeunes à gagner en assurance avec le numérique, à développer leurs compétences et à s’engager localement.",
     "contactTitle": "Rejoignez-nous ou devenez partenaire"
 });
   Object.assign(translations.de, {
-    "moreBio0": "Mehr über Daria",
-    "moreBio1": "Mehr über Katharina",
-    "moreBio2": "Mehr über Rania",
-    "moreBio3": "Mehr über Youssef",
     "start": "Start",
     "activities": "Aktivitäten",
     "board": "Vorstand",
@@ -164,24 +152,20 @@
     "latest": "Unsere Aktivitäten",
     "who": "Über IJBL",
     "people": "Unser Team",
-    "leaders": "Unser Vorstand",
-    "director0": "Vidit koordiniert internationale Jugend- und Bildungsprojekte zu Nachhaltigkeit, Digitalisierung und interkulturellem Dialog. Er ist auch Vorsitzender des Internationalen Jugend- und Bildungsvereins Kaiserslautern.",
+    "leaders": "Vorstand",
+    "director0": "Vidit koordiniert internationale Jugendprojekte zu Nachhaltigkeit, Digitalisierung und interkulturellem Dialog. Er leitet auch einen Jugendverein in Kaiserslautern.",
     "coe": "Europarat (PDF)",
-    "director1": "Meriç ist Trainer und Projektleiter in der Jugendarbeit. Er nutzt Kunst, Musik und Folklore in der Bildungsarbeit und organisiert Jugendbegegnungen, Fortbildungen und Kooperationsprojekte im Rahmen von Erasmus+.",
-    "director2": "Orkhan verbindet in Luxemburg interkulturellen Dialog und gesellschaftliche Beteiligung. Der Europarat führt ihn für die Association Luxembourgeoise pour le Dialogue Interculturel als Teilnehmer der Fortbildung Young Activists for Democracy auf.",
-    "ourMembers": "Unsere Mitglieder",
+    "director1": "Meriç setzt Kunst, Musik und Folklore in der Jugendarbeit ein. Er organisiert Erasmus+ Jugendbegegnungen und Fortbildungen für Fachkräfte.",
+    "director2": "Orkhan engagiert sich für interkulturellen Dialog in Luxemburg. Er nahm an der Fortbildung Young Activists for Democracy des Europarats teil.",
+    "ourMembers": "Mitglieder",
     "topic0": "Design, Illustration und Jugendarbeit",
     "bioA0": "Daria lebt in Estland und schließt ihr Bachelorstudium in Mediendesign und Werbung an der Hochschule Pallas ab. Als Grafikdesignerin und Illustratorin arbeitet sie mit visuellen Geschichten, Marketing und sozialen Medien. Sie spricht Russisch, Englisch und Estnisch.",
-    "bioB0": "Bei Erasmus+ Begegnungen, Schulungen und Projekten zum Kapazitätsaufbau hat sie als Teilnehmerin und Gruppenleiterin internationale Lerngruppen begleitet. Sie engagierte sich beim Europäischen Solidaritätskorps in Polen und Bulgarien sowie bei VitaTiim in Estland. Praktika führten sie zum Pangaea Youth Network in Dänemark sowie für Marketing und Design nach Zypern und in die Slowakei. Sie interessiert sich dafür, wie Kunst jungen Menschen Ausdruck und Teilhabe ermöglicht.",
     "topic1": "Europarecht und Inklusion",
     "bioA1": "Katharina studiert Rechtswissenschaft an der Universität Leipzig mit den Schwerpunkten Strafrecht und Europarecht. Nach dem ersten Staatsexamen bereitet sie sich auf das zweite vor.",
-    "bioB1": "Sie hat Gruppen in europäischen Projekten geleitet und begleitet ehrenamtlich Menschen mit Behinderungen, vor allem junge Menschen. Durch Erasmus+ und andere EU-Initiativen interessiert sie sich besonders für Kulturaustausch und informelle Gruppenaktivitäten, bei denen Menschen unterschiedlicher Herkunft zusammenarbeiten und dauerhafte Kontakte knüpfen.",
     "topic2": "Internationale Zusammenarbeit und Nachhaltigkeit",
     "bioA2": "Rania arbeitet in der Jugendförderung und internationalen Zusammenarbeit. Sie hat einen Bachelor in Lebens- und Umweltwissenschaften und einen berufsorientierten Master im Management von Umweltveränderungen im Mittelmeerraum. Derzeit absolviert sie einen zweiten Master in nachhaltiger Wasser- und Landwirtschaft.",
-    "bioB2": "Bei WeYouth Tunisia und AIESEC Tunisia hat Rania Partnerschaften aufgebaut, Förderanträge und Berichte geschrieben, Gruppen betreut und Workshops moderiert. Sie kennt Erasmus+ Jugendbegegnungen (KA152), Fortbildungen (KA153), Kooperation und Kapazitätsaufbau. Aufenthalte und Freiwilligeneinsätze in Spanien und der Türkei prägen ihr Engagement für Inklusion, Gleichstellung, Friedensarbeit, Umweltschutz und gesellschaftliche Teilhabe.",
     "topic3": "Softwareentwicklung und digitale Bildung",
     "bioA3": "Youssef entwickelt bei einem tunesischen Start-up Software für Kundenbeziehungsmanagement. Vor Ort engagiert er sich ehrenamtlich in der Jugendarbeit und der non-formalen Bildung.",
-    "bioB3": "Als Gruppenleiter bei Erasmus+ Jugendbegegnungen (KA1) hat er die interkulturelle Zusammenarbeit begleitet. Er möchte interaktive Angebote entwickeln, mit denen Jugendliche sicherer mit digitalen Medien umgehen, persönliche Fähigkeiten entwickeln und sich vor Ort einbringen.",
     "contactTitle": "Mitmachen oder kooperieren"
 });
   const photos = [...document.querySelectorAll('.gallery figure')];
@@ -258,19 +242,3 @@
   menuToggle.hidden = false;
   document.documentElement.classList.add('js');
 })();
-
-// Match the collapsed profile heights across both sections, even after translation.
-const profiles = [...document.querySelectorAll('.board-grid article')];
-function sizeProfiles() {
-  const root = document.documentElement;
-  root.style.removeProperty('--profile-height');
-  const heights = profiles.map(card => {
-    const details = card.querySelector('details[open]');
-    const extra = details ? details.offsetHeight - details.querySelector('summary').offsetHeight : 0;
-    return card.getBoundingClientRect().height - extra;
-  });
-  root.style.setProperty('--profile-height', Math.ceil(Math.max(...heights)) + 'px');
-}
-document.fonts.ready.then(sizeProfiles);
-window.addEventListener('resize', sizeProfiles);
-new MutationObserver(sizeProfiles).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
