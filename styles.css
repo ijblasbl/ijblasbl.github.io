@@ -27,14 +27,28 @@ img{display:block;object-fit:cover}
 .nav-contact{color:white;background:var(--blue);padding:11px 20px}
 .menu-toggle{display:none}
 .hero,.contact-section{background:var(--blue);color:white;overflow:hidden}
-.hero{background:radial-gradient(ellipse at 75% 30%,#134dc0,transparent 65%),var(--blue)}
+.hero{
+  position:relative;
+  isolation:isolate;
+  background:radial-gradient(ellipse at 72% 45%,#1751b9,transparent 64%),linear-gradient(112deg,#061a42,#003399 64%,#062763);
+}
+.hero::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:-1;
+  background:url("./assets/europe.svg") no-repeat center / clamp(1160px,120vw,1720px) auto;
+  transform:translateX(min(2vw,28px));
+  mask-image:linear-gradient(90deg,transparent 6%,#0004 27%,#000 46%);
+}
+@media(min-width:761px){.hero .intro{max-width:min(465px,44vw)}}
 .hero-inner{display:grid;grid-template-columns:52% 43%;justify-content:space-between;align-items:center;padding-block:clamp(70px,6.8vw,100px)}
 .eyebrow,.work-category,.detail-label{display:flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.13em;text-transform:uppercase;font-weight:800;color:var(--blue)}
 .eyebrow:before{content:"";width:34px;height:3px;background:var(--gold)}
 .hero .eyebrow,.contact-section .eyebrow{color:white}
 .hero .eyebrow{letter-spacing:.065em;font-size:12px}
 .hero .eyebrow:before{display:none}
-.hero .eyebrow span:first-child{color:var(--gold);font-size:18px}
+.hero .eyebrow span:first-child{white-space:nowrap;color:var(--gold);font-size:18px}
 h1,h2,h3{line-height:1.08;letter-spacing:-.045em;text-wrap:balance}
 h1{font-size:clamp(36px,4.35vw,62px);margin:20px 0;font-weight:700;line-height:1.12;letter-spacing:-.025em}
 h1 em{display:block;font:inherit;color:var(--gold)}
@@ -141,6 +155,12 @@ h3{font-size:22px}
 .nav-contact{padding:9px 12px;font-size:12px;gap:4px}
 .hero-inner,.work-grid,.about-copy,.contact-inner{grid-template-columns:1fr;gap:34px}
 .hero-inner{padding:48px 0 60px;gap:65px}
+.hero::before{
+  background-size:1100px auto;
+  background-position:50% -281px;
+  transform:translateX(38%);
+  mask-image:linear-gradient(90deg,transparent,#000 48%);
+}
 h1{font-size:clamp(30px,9.3vw,52px);margin:18px 0}
 html:not(:lang(en)) h1{font-size:7.6vw}
 .actions{margin-top:24px}
@@ -155,6 +175,9 @@ figcaption{min-height:56px;font-size:14px}
 .focus-grid{grid-template-columns:1fr}
 .main-nav{flex-wrap:wrap;padding-bottom:12px}
 html:not(.js) .site-header{position:static}
+}
+@media(max-width:480px){
+  .hero::before{background-position:50% -315px}
 }
 @media(max-width:420px){
 .nav-contact span:last-child{display:none}
