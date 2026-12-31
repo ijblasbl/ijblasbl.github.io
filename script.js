@@ -165,6 +165,8 @@
     "bioA3": "Youssef entwickelt bei einem tunesischen Start-up Software für Kundenbeziehungsmanagement. Vor Ort engagiert er sich ehrenamtlich in der Jugendarbeit und der non-formalen Bildung.",
     "contactTitle": "Mitmachen oder kooperieren"
 });
+  Object.assign(translations.fr, {events:'Événements', study:'Étudier au Luxembourg', allEvents:'Tous les événements →'});
+  Object.assign(translations.de, {events:'Veranstaltungen', study:'Studieren in Luxemburg', allEvents:'Alle Veranstaltungen →'});
   const photos = [...document.querySelectorAll('.gallery figure')];
   let current = 0;
   document.querySelectorAll('.arrows button').forEach((button, index) => {
@@ -174,8 +176,8 @@
       photos[current].hidden = false;
     });
   });
-  document.querySelector('.arrows').hidden = false;
-  const links = [...document.querySelectorAll('.main-nav a')];
+  if (photos.length) document.querySelector('.arrows').hidden = false;
+  const links = [...document.querySelectorAll('.main-nav a[href^="#"]')];
   const sections = links.map(link => document.querySelector(link.hash));
   function highlight() {
     const active = sections.filter(section => section.getBoundingClientRect().top <= 130).pop();
@@ -233,7 +235,15 @@
     }
   });
   window.matchMedia('(max-width: 960px)').addEventListener('change', () => setMenu(false));
-  document.querySelector('.language-switch').hidden = false;
+  if (languageButtons.length) document.querySelector('.language-switch').hidden = false;
+  const viewer = document.querySelector('#workshop-photo');
+  const thumbs = document.querySelectorAll('.thumbs a');
+  thumbs.forEach(link => link.addEventListener('click', event => {
+    event.preventDefault();
+    viewer.src = link.href;
+    viewer.alt = link.querySelector('img').alt;
+    thumbs.forEach(item => item.setAttribute('aria-current', String(item === link)));
+  }));
   menuToggle.hidden = false;
   document.documentElement.classList.add('js');
 })();
