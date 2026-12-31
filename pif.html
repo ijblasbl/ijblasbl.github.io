@@ -8,22 +8,27 @@
 <link rel="stylesheet" href="./styles.css?v=20261231">
 <script defer src="./script.js?v=20261231"></script>
 <style>
-.pif-fields,.answer,.pif-table{background:white;border:1px solid var(--line);border-radius:16px;margin:18px 0}
+.pif-fields,.copy-body,.pif-table{background:white;border:1px solid var(--line);border-radius:16px;margin:18px 0}
 .pif-fields div{display:grid;grid-template-columns:30% 1fr auto;align-items:center;gap:12px;padding:14px 22px}
 .pif-fields div+div{border-top:1px solid var(--line)}
 .pif-fields dt{color:#425a82;font-size:15px}
 .pif-fields dd{margin:0;font-weight:650}
 .pif-copy{display:block;color:var(--blue);background:var(--light);border:1px solid #c5d5ed;border-radius:10px;font-size:15px;font-weight:700;padding:8px 14px;min-width:84px}
 .pif-copy:hover,.pif-copy:focus-visible{background:var(--blue);color:white}
-.answer{padding:24px}
+.copy-body{padding:24px}
 .copy-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:20px}
 .copy-heading h2{margin:0}
-.content .answer :is(h3,h4){line-height:1.2;margin:0;color:var(--blue);font-size:22px}
+.content .copy-body h3{margin:24px 0 8px;color:var(--blue);font-size:22px}
+.content .copy-body h3:first-child{margin-top:0}
+.content .copy-body p,.copy-body li{margin:0 0 10px;max-width:92ch}
+.copy-body ul{margin:0;padding-left:22px}
+.copy-body li::marker{color:var(--blue)}
+.content .copy-body p:last-child{margin-bottom:0}
 .pif-table{overflow:auto}
 .pif-table table{border-collapse:collapse;min-width:820px;width:100%;text-align:left;font-size:15px}
 .pif-table th,.pif-table td{padding:14px;border-bottom:1px solid var(--line)}
 .pif-table th{background:var(--blue);color:white}
-@media(max-width:700px){.pif-fields div{grid-template-columns:1fr auto;padding:15px;gap:4px 10px}.pif-fields button{grid-area:1/2/3/3}.answer{padding:17px}}
+@media(max-width:700px){.pif-fields div{grid-template-columns:1fr auto;padding:15px;gap:4px 10px}.pif-fields button{grid-area:1/2/3/3}.copy-body{padding:17px}}
 @media print{.pif-copy{display:none}.pif-table table{min-width:0;font-size:10px}.pif-table td,.pif-table th{padding:4px}}
 </style>
 </head>
@@ -89,32 +94,35 @@
 <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/ijblux.asbl/">@IJBLUX.ASBL</a></dd></div>
 </dl></section>
 <section id="background"><div class="copy-heading"><h2>Background and experience</h2></div>
-<div class="copy-body"><article class="answer"><h3>Organisation profile</h3><div class="response"><p>Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. is a Luxembourgish non-profit youth and education association founded in August 2026 and registered with the Luxembourg Trade and Companies Register in September 2026. Its statutory purpose is to promote the development of young people, education, intercultural understanding, inclusion, social participation and cooperation in Luxembourg and internationally, with particular attention to young people and persons with fewer opportunities.</p><p>The association can organise workshops, training activities, youth exchanges, cultural activities, conferences and community events; develop educational, youth, social, cultural, environmental and digital projects; create learning materials and publications; support the personal, social and professional development of young people and volunteers; and cooperate with public authorities, schools, universities, associations, foundations and other partners in Luxembourg and abroad.</p><p>Its programme profile combines non-formal education with digital and AI literacy, media awareness, intercultural learning, youth participation, social inclusion, sustainability, creativity and European cooperation. The association builds on the board&#x27;s previous youth-work and Erasmus+ experience, including substantial experience gained through Internationaler Jugend- und Bildungsverein Kaiserslautern e.V. (IJBK e.V.) in Germany, and is now expanding this experience through an independent Luxembourg-based organisation and new local partnerships.</p>
-</div></article><h3>Youth work</h3><p>As a newly established organisation, the Luxembourg association is developing its regular local and European youth-work programme around the following areas:</p>
-<article class="answer"><h3>Non-formal education and community participation</h3><div class="response"><p>Interactive workshops, peer-learning activities, community events and practical learning formats that strengthen confidence, cooperation, participation and social competences.</p></div></article>
-
-<article class="answer"><h3>Digital literacy, Artificial Intelligence and online safety</h3><div class="response"><p>Youth-friendly activities on responsible AI use, critical digital skills, media literacy, online awareness, digital well-being, misinformation, privacy and safe participation in digital spaces.</p></div></article>
-
-<article class="answer"><h3>Intercultural dialogue and inclusion</h3><div class="response"><p>Activities that bring together young people from different cultural and social backgrounds, support mutual understanding and reduce barriers to participation, especially for young people with fewer opportunities.</p></div></article>
-
-<article class="answer"><h3>European mobility and Erasmus+ cooperation</h3><div class="response"><p>Development and participation in Youth Exchanges, Training Courses, partnership-building activities and other European youth initiatives, with attention to preparation, participant support, non-formal learning and dissemination.</p></div></article>
-
-<article class="answer"><h3>Sustainability, creativity and well-being</h3><div class="response"><p>Educational activities that connect environmental awareness, creative expression, culture, arts, healthy lifestyles and personal well-being with active youth participation.</p></div></article>
-
-<article class="answer"><h3>Youth leadership and project development</h3><div class="response"><p>Supporting young people and youth workers in idea development, project planning, facilitation, communication, reflection and the use of European opportunities for learning and civic engagement.</p></div></article>
-<article class="answer"><h3>Formats and participants</h3><div class="response"><p>Implementation formats: workshops, youth exchanges, training courses, local community actions, partnership-based projects, youth-led activities, cultural events, peer learning and digital dissemination.</p><p>Main target groups: young people, students, volunteers and youth workers in Luxembourg and partner countries, with a particular focus on inclusion and access for participants with fewer opportunities.</p></div></article></div></section>
+<div class="copy-body">
+<h3>Organisation profile</h3>
+<p>Internationaler Jugend- und Bildungsverein Luxembourg a.s.b.l. is a Luxembourgish non-profit youth and education association founded in August 2026 and registered with the Luxembourg Trade and Companies Register in September 2026. Its statutory purpose is to promote the development of young people, education, intercultural understanding, inclusion, social participation and cooperation in Luxembourg and internationally, with particular attention to young people and persons with fewer opportunities.</p>
+<p>The association can organise workshops, training activities, youth exchanges, cultural activities, conferences and community events; develop educational, youth, social, cultural, environmental and digital projects; create learning materials and publications; support the personal, social and professional development of young people and volunteers; and cooperate with public authorities, schools, universities, associations, foundations and other partners in Luxembourg and abroad.</p>
+<p>Its programme profile combines non-formal education with digital and AI literacy, media awareness, intercultural learning, youth participation, social inclusion, sustainability, creativity and European cooperation. The association builds on the board&#x27;s previous youth-work and Erasmus+ experience, including substantial experience gained through Internationaler Jugend- und Bildungsverein Kaiserslautern e.V. (IJBK e.V.) in Germany, and is now expanding this experience through an independent Luxembourg-based organisation and new local partnerships.</p>
+<h3>Youth work</h3>
+<p>As a newly established organisation, the Luxembourg association is developing its regular local and European youth-work programme around the following areas:</p>
+<ul>
+<li><strong>Non-formal education and community participation</strong> — Interactive workshops, peer-learning activities, community events and practical learning formats that strengthen confidence, cooperation, participation and social competences.</li>
+<li><strong>Digital literacy, Artificial Intelligence and online safety</strong> — Youth-friendly activities on responsible AI use, critical digital skills, media literacy, online awareness, digital well-being, misinformation, privacy and safe participation in digital spaces.</li>
+<li><strong>Intercultural dialogue and inclusion</strong> — Activities that bring together young people from different cultural and social backgrounds, support mutual understanding and reduce barriers to participation, especially for young people with fewer opportunities.</li>
+<li><strong>European mobility and Erasmus+ cooperation</strong> — Development and participation in Youth Exchanges, Training Courses, partnership-building activities and other European youth initiatives, with attention to preparation, participant support, non-formal learning and dissemination.</li>
+<li><strong>Sustainability, creativity and well-being</strong> — Educational activities that connect environmental awareness, creative expression, culture, arts, healthy lifestyles and personal well-being with active youth participation.</li>
+<li><strong>Youth leadership and project development</strong> — Supporting young people and youth workers in idea development, project planning, facilitation, communication, reflection and the use of European opportunities for learning and civic engagement.</li>
+</ul>
+<p><strong>Implementation formats</strong> — workshops, youth exchanges, training courses, local community actions, partnership-based projects, youth-led activities, cultural events, peer learning and digital dissemination.</p>
+<p><strong>Main target groups</strong> — young people, students, volunteers and youth workers in Luxembourg and partner countries, with a particular focus on inclusion and access for participants with fewer opportunities.</p>
+</div></section>
 <section id="people"><div class="copy-heading"><h2>Board and project expertise</h2></div>
-<div class="copy-body"><h3>Board</h3>
-<article class="answer"><h4>Vidit Goyal - President</h4><div class="response"><p>Strategy, Erasmus+ coordination, digital education, AI and international partnerships</p><p>Background in Artificial Intelligence and Data Science, with experience in non-formal education design, Erasmus+ project coordination and international partner relations. Through his work with IJBK e.V. in Germany, he has been involved in the development and coordination of international youth, education and innovation activities with a strong focus on digital transformation, intercultural learning and European cooperation. He also holds training in Nutrition and Conflict Management.</p><p>Core strengths: strategic leadership; quality assurance; legal and financial oversight; project development; digital and AI-related education; international partnerships; coordination and organisational development.</p></div></article>
-
-<article class="answer"><h4>Orkhan Nabiiev - Deputy President</h4><div class="response"><p>Intercultural dialogue, youth participation, democracy and Luxembourg-based networking</p><p>Orkhan contributes experience in intercultural dialogue, democratic youth participation and European youth activities. His background supports projects connecting Luxembourg-based youth work with wider European participation, inclusion and human-rights education.</p><p>Core strengths: intercultural dialogue; youth participation; democracy and human-rights education; local networking in Luxembourg; international cooperation; inclusion and community engagement.</p></div></article>
-
-<article class="answer"><h4>Meriç Tahan - Vice-President</h4><div class="response"><p>NGO management, non-formal education, Erasmus+ project design, facilitation, arts and culture</p><p>Meriç is an experienced youth leader and facilitator with a Master&#x27;s degree in NGO Management. His expertise includes non-formal education, project proposal design, arts and cultural learning, and management of Erasmus+ activities. He brings strong experience in facilitation, partnership development and youth empowerment.</p><p>Core strengths: NGO management; Erasmus+ project design; non-formal education; facilitation and training; arts, music and culture; proposal development; youth empowerment; partnership management.</p></div></article>
+<div class="copy-body">
+<h3>Board</h3>
+<p><strong>Vidit Goyal, President</strong> — Strategy, Erasmus+ coordination, digital education, AI and international partnerships. Background in Artificial Intelligence and Data Science, with experience in non-formal education design, Erasmus+ project coordination and international partner relations. Through his work with IJBK e.V. in Germany, he has been involved in the development and coordination of international youth, education and innovation activities with a strong focus on digital transformation, intercultural learning and European cooperation. He also holds training in Nutrition and Conflict Management. Core strengths: strategic leadership; quality assurance; legal and financial oversight; project development; digital and AI-related education; international partnerships; coordination and organisational development.</p>
+<p><strong>Orkhan Nabiiev, Deputy President</strong> — Intercultural dialogue, youth participation, democracy and Luxembourg-based networking. Orkhan contributes experience in intercultural dialogue, democratic youth participation and European youth activities. His background supports projects connecting Luxembourg-based youth work with wider European participation, inclusion and human-rights education. Core strengths: intercultural dialogue; youth participation; democracy and human-rights education; local networking in Luxembourg; international cooperation; inclusion and community engagement.</p>
+<p><strong>Meriç Tahan, Vice-President</strong> — NGO management, non-formal education, Erasmus+ project design, facilitation, arts and culture. Meriç is an experienced youth leader and facilitator with a Master&#x27;s degree in NGO Management. His expertise includes non-formal education, project proposal design, arts and cultural learning, and management of Erasmus+ activities. He brings strong experience in facilitation, partnership development and youth empowerment. Core strengths: NGO management; Erasmus+ project design; non-formal education; facilitation and training; arts, music and culture; proposal development; youth empowerment; partnership management.</p>
 <h3>Members</h3>
-<article class="answer"><h4>Daria Taranzhina</h4><div class="response"><p>Design, illustration & youth work</p><p>Daria is a graphic designer and illustrator based in Estonia. She is completing a bachelor’s degree in media design and advertising at Pallas University of Applied Sciences. She works across visual storytelling, marketing and social media, and speaks Russian, English and Estonian.</p></div></article>
-<article class="answer"><h4>Katharina Simon</h4><div class="response"><p>European law & inclusion</p><p>Katharina studies law at Leipzig University in Germany, specialising in criminal and European law. Having passed her first state examination, she is preparing for the second.</p></div></article>
-<article class="answer"><h4>Rania Hadhri</h4><div class="response"><p>International cooperation & sustainability</p><p>Rania works in youth development and international cooperation. She holds a bachelor’s degree in life and environmental sciences and a professional master’s in environmental change management in the Mediterranean. She is completing a second master’s in sustainable water and agriculture management.</p></div></article>
-<article class="answer"><h4>Youssef Kammoun</h4><div class="response"><p>Software engineering & digital education</p><p>Youssef is a software engineer at a Tunisian startup developing customer relationship management applications. He also volunteers locally in youth work and non-formal education.</p></div></article>
+<p><strong>Daria Taranzhina</strong> — Design, illustration & youth work. Daria is a graphic designer and illustrator based in Estonia. She is completing a bachelor’s degree in media design and advertising at Pallas University of Applied Sciences. She works across visual storytelling, marketing and social media, and speaks Russian, English and Estonian.</p>
+<p><strong>Katharina Simon</strong> — European law & inclusion. Katharina studies law at Leipzig University in Germany, specialising in criminal and European law. Having passed her first state examination, she is preparing for the second.</p>
+<p><strong>Rania Hadhri</strong> — International cooperation & sustainability. Rania works in youth development and international cooperation. She holds a bachelor’s degree in life and environmental sciences and a professional master’s in environmental change management in the Mediterranean. She is completing a second master’s in sustainable water and agriculture management.</p>
+<p><strong>Youssef Kammoun</strong> — Software engineering & digital education. Youssef is a software engineer at a Tunisian startup developing customer relationship management applications. He also volunteers locally in youth work and non-formal education.</p>
 </div></section>
 <section><h2>Experience through IJBK e.V.</h2><p>The board brings experience from IJBK e.V. in Germany. IJBK coordinated these five projects in 2026.</p><div class="pif-table"><table><thead><tr><th>Project</th><th>Year</th><th>Country</th><th>Role</th><th>Reference</th><th>Focus</th></tr></thead><tbody><tr><td>DiscoverEU Memories Journal</td><td>2026</td><td>Germany</td><td>Coordinator</td><td>2025-2-DE04-KA155-YOU-000369746</td><td></td></tr>
 <tr><td>Green Stage for Sustainable Future</td><td>2026</td><td>Norway</td><td>Coordinator</td><td>2025-3-DE04-KA152-YOU-000371562</td><td>Sustainability</td></tr>
@@ -153,8 +161,13 @@
   }
   document.querySelectorAll('.pif-fields div').forEach(row =>
     addCopy(row, row.querySelector('dd'), 'Copy', row.querySelector('dt').textContent));
-  document.querySelectorAll('.copy-heading').forEach(heading =>
-    addCopy(heading, heading.nextElementSibling, 'Copy section', heading.querySelector('h2').textContent));
+  document.querySelectorAll('.copy-heading').forEach(heading => {
+    const body = heading.nextElementSibling;
+    // Keep headings, paragraphs and list items on consecutive lines when pasted.
+    const lines = Array.from(body.querySelectorAll('h3, p, li'), item =>
+      (item.matches('li') ? '• ' : '') + item.textContent.trim());
+    addCopy(heading, body, 'Copy section', heading.querySelector('h2').textContent, lines.join('\n'));
+  });
   const table = document.querySelector('.pif-table table');
   const data = Array.from(table.rows, row => Array.from(row.cells, cell => cell.textContent).join('\t')).join('\n');
   addCopy(table.closest('section'), table, 'Copy table', 'Project experience', data);
